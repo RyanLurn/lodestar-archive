@@ -132,7 +132,7 @@ html.dark .shiki span {
 
 /* Inline code */
 span.shiki {
-  @apply rounded-xs px-2 py-1;
+  @apply rounded-md px-2 py-1;
 }
 
 /* Chrome, Safari */
