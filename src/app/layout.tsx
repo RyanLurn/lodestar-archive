@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 
-import { Geist_Mono, Geist } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 import "@/app/globals.css";
+import { Geist_Mono, Geist } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 
 import { ModeToggle } from "@/components/mode-toggle";
@@ -38,6 +39,7 @@ export default function RootLayout({
           <div className="h-dvh">{children}</div>
         </Providers>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
