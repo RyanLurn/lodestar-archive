@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { Geist_Mono, Geist } from "next/font/google";
 
 import "@/app/globals.css";
+import { Analytics } from "@vercel/analytics/next";
+
 import { ModeToggle } from "@/components/mode-toggle";
 import { Providers } from "@/components/providers";
 
@@ -35,6 +37,7 @@ export default function RootLayout({
           <ModeToggle className="fixed top-3 right-3 z-50" />
           <div className="h-dvh">{children}</div>
         </Providers>
+        <Analytics />
       </body>
     </html>
   );
